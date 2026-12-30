@@ -664,3 +664,35 @@ msgid ""
 msgstr ""
 "Rendim. del trabajo (Si se calcula Dinerarios, el Nº de terceros se ha de "
 "actualizar manualmente)"
+
+msgctxt "model:aeat.111.mapping,string:"
+msgid "Aeat 111 Mapping"
+msgstr "Mapeo AEAT 111"
+
+msgctxt "model:aeat.111.mapping-account.account,string:"
+msgid "Aeat 111 Mapping - Account"
+msgstr "Relación Códigos de Mapeo de Cuentas AEAT 111"
+
+msgctxt "model:aeat.111.mapping-account.account.template,string:"
+msgid "Aeat 111 Mapping - Account Template"
+msgstr "Relación Códigos de Mapeo de Cuentas AEAT 111"
+
+msgctxt "model:aeat.111.mapping-account.tax.code,string:"
+msgid "Aeat 111 Mapping - Account Tax Code"
+msgstr "Relación Mapeo AEAT 111 Codigos de impuestos"
+
+msgctxt "model:aeat.111.mapping-account.tax.code.template,string:"
+msgid "Aeat 111 Mapping - Account Tax Code Template"
+msgstr "Relación Mapeo AEAT 111 Codigos de impuestos"
+
+msgctxt "model:aeat.111.report,string:"
+msgid "Aeat 111 Report"
+msgstr "Informe AEAT 111"
+
+msgctxt "model:aeat.111.report.register,string:"
+msgid "Aeat 111 Report Register"
+msgstr "Registro AEAT 111"
+
+msgctxt "model:aeat.111.template.mapping,string:"
+msgid "Aeat 111 Template Mapping"
+msgstr "Mapeo de Plantillas AEAT 111"
