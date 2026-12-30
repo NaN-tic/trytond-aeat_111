@@ -663,3 +663,35 @@ msgid ""
 msgstr ""
 "Rendim. del treball (Si es calcula Dineraris, el Nº de tercers s'ha "
 "d'actualitzar manualment)"
+
+msgctxt "model:aeat.111.mapping,string:"
+msgid "Aeat 111 Mapping"
+msgstr "Mapeig AEAT 111"
+
+msgctxt "model:aeat.111.mapping-account.account,string:"
+msgid "Aeat 111 Mapping - Account"
+msgstr "AEAT 111 Relació de codis de mapeig de comptes"
+
+msgctxt "model:aeat.111.mapping-account.account.template,string:"
+msgid "Aeat 111 Mapping - Account Template"
+msgstr "AEAT 111 Relació de codis de mapeig de comptes"
+
+msgctxt "model:aeat.111.mapping-account.tax.code,string:"
+msgid "Aeat 111 Mapping - Account Tax Code"
+msgstr "Relació Mapeig AEAT 111 Codis d'impostos"
+
+msgctxt "model:aeat.111.mapping-account.tax.code.template,string:"
+msgid "Aeat 111 Mapping - Account Tax Code Template"
+msgstr "Relació Mapeig AEAT 111 Codis d'impostos"
+
+msgctxt "model:aeat.111.report,string:"
+msgid "Aeat 111 Report"
+msgstr "Informe AEAT 111"
+
+msgctxt "model:aeat.111.report.register,string:"
+msgid "Aeat 111 Report Register"
+msgstr "Registre AEAT 111"
+
+msgctxt "model:aeat.111.template.mapping,string:"
+msgid "Aeat 111 Template Mapping"
+msgstr "Mapeig de plantilla AEAT 111"
