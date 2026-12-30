@@ -10,7 +10,7 @@ from trytond.modules.account_invoice.tests.tools import \
 from trytond.modules.company.tests.tools import create_company, get_company
 from trytond.modules.currency.tests.tools import get_currency
 from trytond.tests.test_tryton import drop_db
-from trytond.tests.tools import activate_modules
+from trytond.modules.account_es.tests.tools import activate_es_modules, get_tax
 
 
 class Test(unittest.TestCase):
@@ -35,7 +35,7 @@ class Test(unittest.TestCase):
     def test(self):
 
         # Activate modules
-        activate_modules(['aeat_111', 'account_es', 'account_invoice'])
+        activate_es_modules(['aeat_111', 'account_es', 'account_invoice'])
 
         # Create company
         eur = get_currency('EUR')
@@ -121,13 +121,7 @@ class Test(unittest.TestCase):
         supplier02.save()
 
         # Create account category
-        Tax = Model.get('account.tax')
-        tax, = Tax.find([
-            ('company', '=', company.id),
-            ('group.kind', '=', 'purchase'),
-            ('name', '=', 'IVA Deducible 21% (operaciones corrientes)'),
-            ('parent', '=', None),
-        ], limit=1)
+        tax = get_tax('iva_sop_21_ser', company=company)
         ProductCategory = Model.get('product.category')
         account_category = ProductCategory(name="Account Category")
         account_category.accounting = True
